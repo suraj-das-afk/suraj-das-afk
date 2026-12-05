@@ -67,7 +67,6 @@ I enjoy turning ideas into practical projects, exploring new technologies, and b
 
 ### 🎮 APEX LAST STAND
 **Godot Engine | GDScript | 2D Game Development**
-
 An in-development 2D action game featuring:
 
 - 8-direction character movement.
@@ -79,17 +78,15 @@ An in-development 2D action game featuring:
 
 ### 🧠 CareSense AI
 **React Native | Artificial Intelligence | Healthcare**
-
 An AI-powered healthcare application designed to help users understand symptoms, explore health information, and discover relevant medical guidance.
+[View Repository](https://github.com/suraj-das-afk/CareSenseAI-Frontend)
 
 ### 🛡️ Sentinel
 **Python | Docker | PostgreSQL | Redis**
-
 A monitoring and incident-management platform focused on project monitoring, event logging, alert rules, and incident tracking.
 
 ### 🤖 APEX Unified Security
 **Python | Discord.py | PostgreSQL | Docker**
-
 A Discord security and moderation bot featuring verification, server protection, automated moderation, and centralized security logging.
 
 ---
