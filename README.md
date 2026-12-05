@@ -79,6 +79,7 @@ An in-development 2D action game featuring:
 ### 🧠 CareSense AI
 **React Native | Artificial Intelligence | Healthcare**
 An AI-powered healthcare application designed to help users understand symptoms, explore health information, and discover relevant medical guidance.
+
 [View Repository](https://github.com/suraj-das-afk/CareSenseAI-Frontend)
 
 ### 🛡️ Sentinel
